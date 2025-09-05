@@ -1,1 +1,1 @@
-# dashboard-bossx
+# BossX Dashboard
